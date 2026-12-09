@@ -235,7 +235,9 @@
     els.prev.disabled = current === 0;
     els.next.disabled = current === slides.length - 1;
     els.moduleSelect.value = String(item.moduleIndex);
-    document.title = `${item.title} · ${deck.shortTitle || brand} · ${brand}`;
+    const titleParts = [item.title, deck.shortTitle || brand, brand]
+      .filter((part, index, list) => part && list.indexOf(part) === index);
+    document.title = titleParts.join(' · ');
 
     els.contentsList.querySelectorAll('button').forEach((button, index) => {
       if (index === current) button.setAttribute('aria-current', 'true');
