@@ -550,7 +550,10 @@ ul,ol{margin:0}
   .art-top{right:8px}
 }
 @media (max-width:560px){
-  .topnav{display:none}
+  .topnav{gap:8px}
+  .topnav > a:not(.btn){display:none}
+  .topnav > a.btn.coral{display:none}
+  .topnav .btn.small{min-height:38px;padding:8px 14px;font-size:13px}
 }
 @media (max-width:460px){
   .brand-text small{display:none}
