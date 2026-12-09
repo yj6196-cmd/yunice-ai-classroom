@@ -122,7 +122,7 @@
 2. 이 폴더(`index.html`·`slides.css`·`slides.js`·`assets/`·`README.md`)를 `slides/` 로 복사합니다.
 3. 커밋하고 push 합니다. Vercel 이 자동으로 다시 배포합니다.
 4. 주소: `https://yunice-ai-classroom.vercel.app/slides/`
-5. 강의실 페이지 상단에 `강의자료` 버튼을 두고 이 주소로 연결하면 한 세트로 보입니다.
+5. 강의실 페이지 상단의 `웹슬라이드` 버튼이 이 주소로 연결되어 있습니다.
 
 따로 운영하려면 새 저장소(예: `yunice-slides`)를 만들어 같은 파일을 올리고,
 Vercel 에서 **New Project → 저장소 선택 → Framework: Other → Deploy** 를 누르면 됩니다.
