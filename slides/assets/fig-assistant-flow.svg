@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="내 반복 업무를 정리하고, 조건을 붙여 맡기고, 다듬어 저장하는 세 단계 도해">
+  <rect width="360" height="200" rx="14" fill="#FFFDFB"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="16" y="24" font-size="8.6" font-weight="800" letter-spacing="1.6" fill="#E11D48">MY WORK → MY ASSISTANT</text>
+    <text x="344" y="24" font-size="8.6" font-weight="700" text-anchor="end" fill="#7A8394">3 STEPS</text>
+
+    <!-- 01 정리 -->
+    <g>
+      <rect x="12" y="57" width="100" height="102" rx="14" fill="#1E293B" opacity=".05"/>
+      <rect x="12" y="54" width="100" height="102" rx="14" fill="#FAF6F1" stroke="rgba(30,41,59,.08)"/>
+      <text x="24" y="72" font-size="8.2" font-weight="800" letter-spacing="1.2" fill="#7A8394">01</text>
+      <circle cx="62" cy="98" r="17" fill="#FFFFFF" stroke="rgba(225,29,72,.22)"/>
+      <g stroke="#E11D48" stroke-width="1.5" stroke-linecap="round">
+        <path d="M55 91h14M55 97h14M55 103h9"/>
+      </g>
+      <text x="24" y="131" font-size="12.2" font-weight="800" fill="#1E293B">정리</text>
+      <text x="24" y="145" font-size="8.2" font-weight="600" fill="#7A8394">반복 업무를 한 줄로</text>
+    </g>
+
+    <g stroke="#CBD5E1" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M117 105h12"/><path d="M125 101l4 4-4 4"/>
+    </g>
+
+    <!-- 02 맡기기 -->
+    <g>
+      <rect x="130" y="57" width="100" height="102" rx="14" fill="#1E293B" opacity=".05"/>
+      <rect x="130" y="54" width="100" height="102" rx="14" fill="#F3F4FF" stroke="rgba(79,70,229,.16)"/>
+      <text x="142" y="72" font-size="8.2" font-weight="800" letter-spacing="1.2" fill="#7A8394">02</text>
+      <circle cx="180" cy="98" r="17" fill="#FFFFFF" stroke="rgba(79,70,229,.22)"/>
+      <g stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" fill="none">
+        <path d="M171 91h18v11h-9l-5 4v-4h-4z"/>
+        <path d="M175 95h10M175 99h6"/>
+      </g>
+      <text x="142" y="131" font-size="12.2" font-weight="800" fill="#1E293B">맡기기</text>
+      <text x="142" y="145" font-size="8.2" font-weight="600" fill="#7A8394">조건을 붙여 지시</text>
+    </g>
+
+    <g stroke="#CBD5E1" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M235 105h12"/><path d="M243 101l4 4-4 4"/>
+    </g>
+
+    <!-- 03 다듬기 -->
+    <g>
+      <rect x="248" y="57" width="100" height="102" rx="14" fill="#1E293B" opacity=".05"/>
+      <rect x="248" y="54" width="100" height="102" rx="14" fill="#E9F8F4" stroke="rgba(18,165,148,.20)"/>
+      <text x="260" y="72" font-size="8.2" font-weight="800" letter-spacing="1.2" fill="#7A8394">03</text>
+      <circle cx="298" cy="98" r="17" fill="#FFFFFF" stroke="rgba(18,165,148,.25)"/>
+      <g stroke="#12A594" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M291 99l5 5 9-10"/>
+      </g>
+      <text x="260" y="131" font-size="12.2" font-weight="800" fill="#1E293B">다듬기</text>
+      <text x="260" y="145" font-size="8.2" font-weight="600" fill="#7A8394">틀린 곳만 고쳐 저장</text>
+    </g>
+
+    <g>
+      <rect x="12" y="170" width="336" height="22" rx="11" fill="#FFF1F4"/>
+      <circle cx="30" cy="181" r="3.2" fill="#E11D48"/>
+      <text x="41" y="184.5" font-size="9.2" font-weight="700" fill="#BE123C">매일 아침 같은 시간, 저장한 지시가 알아서 돌아갑니다</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="손으로 정리하던 아침 30분과 AI 비서와 함께하는 아침 3분을 비교한 도해">
+  <rect width="360" height="200" rx="14" fill="#FFFDFB"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="16" y="24" font-size="8.6" font-weight="800" letter-spacing="1.6" fill="#7A8394">BEFORE</text>
+    <text x="344" y="24" font-size="8.6" font-weight="800" letter-spacing="1.6" text-anchor="end" fill="#12A594">AFTER</text>
+
+    <!-- BEFORE -->
+    <g>
+      <rect x="12" y="54" width="152" height="132" rx="14" fill="#F7F4F0" stroke="rgba(30,41,59,.08)"/>
+      <text x="26" y="76" font-size="10.4" font-weight="800" fill="#6B7280">손으로 하던 아침</text>
+      <g font-size="8.4" font-weight="700" fill="#6B7280">
+        <g transform="rotate(-4 42 100)">
+          <rect x="26" y="90" width="56" height="18" rx="5" fill="#FFFFFF" stroke="rgba(30,41,59,.10)"/>
+          <text x="34" y="102">일정 확인</text>
+        </g>
+        <g transform="rotate(3 118 92)">
+          <rect x="88" y="86" width="62" height="18" rx="5" fill="#FFFDFB" stroke="rgba(30,41,59,.10)"/>
+          <text x="96" y="98">메일 세 통</text>
+        </g>
+        <g transform="rotate(-2 40 128)">
+          <rect x="24" y="118" width="66" height="18" rx="5" fill="#FFFFFF" stroke="rgba(30,41,59,.10)"/>
+          <text x="32" y="130">할 일 메모</text>
+        </g>
+        <g transform="rotate(4 124 126)">
+          <rect x="92" y="114" width="58" height="18" rx="5" fill="#FFFDFB" stroke="rgba(30,41,59,.10)"/>
+          <text x="100" y="126">자료 찾기</text>
+        </g>
+      </g>
+      <text x="26" y="176" font-size="13.6" font-weight="800" fill="#E11D48">30분</text>
+      <text x="64" y="175.5" font-size="8.2" font-weight="600" fill="#7A8394">매일, 손으로</text>
+    </g>
+
+    <g stroke="#CBD5E1" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M172 120h14"/><path d="M180 115l6 5-6 5"/>
+    </g>
+
+    <!-- AFTER -->
+    <g>
+      <rect x="196" y="54" width="152" height="132" rx="14" fill="#EBF9F5" stroke="rgba(18,165,148,.20)"/>
+      <text x="210" y="76" font-size="10.4" font-weight="800" fill="#0F766E">비서와 함께하는 아침</text>
+      <g>
+        <rect x="210" y="86" width="124" height="66" rx="10" fill="#FFFFFF" stroke="rgba(18,165,148,.16)"/>
+        <g stroke="#12A594" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M219 100l2.6 2.6 4.6-5.4"/>
+          <path d="M219 117l2.6 2.6 4.6-5.4"/>
+          <path d="M219 134l2.6 2.6 4.6-5.4"/>
+        </g>
+        <g font-size="8.4" font-weight="700" fill="#334155">
+          <text x="233" y="103">오늘 일정 3건 정리</text>
+          <text x="233" y="120">할 일 우선순위</text>
+          <text x="233" y="137">준비물까지 한 번에</text>
+        </g>
+      </g>
+      <text x="210" y="176" font-size="13.6" font-weight="800" fill="#12A594">3분</text>
+      <text x="242" y="175.5" font-size="8.2" font-weight="600" fill="#7A8394">복사 한 번이면 끝</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF8F5">
+<title>나만의 AI 비서 만들기 · 이윤정 AI 클래스</title>
+<meta name="description" content="이윤정 AI 클래스의 웹슬라이드 템플릿. 4060을 위한 AI 실무 클래스 샘플 덱 12장이 들어 있습니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<!-- 폰트: 인터넷이 없으면 시스템 폰트(맑은 고딕)로 자동 표시됩니다. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="slides.css">
+</head>
+<body class="deck-page" data-deck="yunice-ai-class">
+
+<header class="deck-header">
+  <a class="brand" href="../">
+    <span class="brand-mark">YUNICE</span>
+    <span class="brand-text">이윤정 AI 클래스<small>AI 교육 전문가 이윤정 (유니스골드)</small></span>
+  </a>
+  <div class="deck-heading">
+    <strong>4060을 위한 AI 실무 클래스</strong>
+    <span>1회차 · 나만의 AI 비서 만들기</span>
+  </div>
+  <div class="header-actions">
+    <a href="../" target="_blank" rel="noopener">강의실로</a>
+    <a href="#1">1장으로</a>
+  </div>
+</header>
+
+<div class="deck-shell">
+  <div class="stage">
+    <article class="slide" id="slide" tabindex="-1" aria-label="강의 슬라이드">
+      <div class="slide-topline">
+        <span class="module-label" id="module-label"></span>
+        <span class="time-label" id="time-label"></span>
+      </div>
+      <h1 id="slide-title"></h1>
+      <p class="slide-lead" id="slide-lead"></p>
+      <ul class="slide-points" id="slide-points"></ul>
+      <div class="compare-grid" id="slide-compare" hidden></div>
+      <div class="slide-media" id="slide-media" hidden></div>
+      <div class="prompt-card" id="prompt-card" hidden>
+        <div class="card-heading">
+          <span>바로 쓰는 프롬프트</span>
+          <button type="button" id="copy-prompt">프롬프트 복사</button>
+        </div>
+        <pre id="slide-prompt"></pre>
+      </div>
+      <div class="activity-card" id="activity-card" hidden>
+        <strong>직접 해보기</strong>
+        <p id="slide-activity"></p>
+      </div>
+      <span class="slide-number-ghost" id="slide-number-ghost" aria-hidden="true"></span>
+    </article>
+  </div>
+</div>
+
+<footer class="deck-controls">
+  <button type="button" id="contents-open" aria-expanded="false" aria-controls="contents-panel">목차</button>
+  <label class="module-select-wrap">
+    <span>모듈</span>
+    <select id="module-select" aria-label="모듈 선택"></select>
+  </label>
+  <div class="nav-buttons">
+    <button type="button" id="prev-slide">← 이전</button>
+    <span class="slide-counter" id="slide-counter">1 / 12</span>
+    <button type="button" id="next-slide">다음 →</button>
+  </div>
+  <button type="button" id="print-deck">인쇄 · PDF</button>
+  <button type="button" id="fullscreen">전체화면</button>
+  <div class="progress-track"><span id="progress-bar"></span></div>
+</footer>
+
+<aside class="contents-panel" id="contents-panel" aria-label="강의 목차">
+  <div class="contents-head">
+    <p class="eyebrow">CONTENTS</p>
+    <button type="button" class="icon-button" id="contents-close" aria-label="목차 닫기">×</button>
+  </div>
+  <ol id="contents-list"></ol>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="print-deck" id="print-deck-container"></div>
+
+<!--
+  ============================================================
+  슬라이드 내용은 아래 JSON 하나만 고치면 됩니다.
+  자세한 설명은 README.md 를 보세요.
+
+  deck.shortTitle  브라우저 탭 제목에 쓰는 짧은 이름
+  deck.brand       인쇄물 위에 찍히는 이름 (기본값 '이윤정 AI 클래스')
+  modules[].title  목차·모듈 선택에 보이는 모듈 이름
+  slides[].time    오른쪽 위 시간 표시 (없으면 숨김)
+  slides[].layout  "cover" | "compare" | "checklist" | 없음(기본)
+  slides[].points  목록 (배열, 없으면 숨김)
+  slides[].compare 비교 카드 { left:{label,title,items}, right:{label,title,items} }
+  slides[].images  도해 { src, alt, caption }
+  slides[].prompt  프롬프트 카드 (문자열, 줄바꿈은 \n)
+  slides[].activity '직접 해보기' 한 줄
+  ============================================================
+-->
+<script type="application/json" id="deck-data">
+{
+  "shortTitle": "나만의 AI 비서 만들기",
+  "brand": "이윤정 AI 클래스",
+  "modules": [
+    {
+      "title": "1. 여는 시간",
+      "slides": [
+        {
+          "layout": "cover",
+          "time": "00:00~10:00",
+          "title": "나만의 AI 비서 만들기",
+          "lead": "4060을 위한 AI 실무 클래스 · 1회차. 오늘 120분이면, 매일 반복하던 일 하나를 AI에게 넘길 수 있습니다.",
+          "points": [
+            "4주 · 주 1회 120분",
+            "준비물 · 노트북과 크롬",
+            "결과물 · 내 업무 비서 3개"
+          ]
+        },
+        {
+          "time": "10:00~20:00",
+          "title": "오늘 끝나면, 아침마다 하던 일 하나가 사라집니다",
+          "lead": "새 도구를 배우는 시간이 아닙니다. 지금 손으로 하는 일을 그대로 시키는 연습입니다.",
+          "points": [
+            "내 반복 업무 3개 찾기",
+            "그중 하나를 AI에게 맡기기",
+            "매일 자동으로 돌게 만들기",
+            "안 될 때 고치는 법까지"
+          ]
+        },
+        {
+          "time": "20:00~35:00",
+          "title": "AI 비서는 검색창이 아니라, 일을 맡기는 자리입니다",
+          "lead": "같은 AI라도 묻는 방식에 따라 답이 달라집니다. 질문은 한 번, 지시는 계속 씁니다.",
+          "points": [
+            "질문 · 궁금한 것을 물어본다",
+            "지시 · 조건을 정해 결과를 받는다",
+            "위임 · 같은 지시를 반복해 맡긴다",
+            "검색은 답을, 비서는 결과물을 준다"
+          ]
+        },
+        {
+          "layout": "compare",
+          "time": "35:00~50:00",
+          "title": "묻는 사람과 맡기는 사람",
+          "lead": "두 사람의 하루는 30분 차이입니다. 다른 것은 도구가 아니라 말투입니다.",
+          "compare": {
+            "left": {
+              "label": "QUESTION",
+              "title": "검색창에 묻기",
+              "items": [
+                "“환불 규정이 뭐야?”",
+                "답을 읽고 내가 정리",
+                "매번 처음부터 다시",
+                "결과물은 내 손에"
+              ]
+            },
+            "right": {
+              "label": "DELEGATE",
+              "title": "비서에게 맡기기",
+              "items": [
+                "“환불 문의 메일을 정중하게 써 줘”",
+                "조건만 확인하고 바로 사용",
+                "같은 지시를 저장해 재사용",
+                "결과물이 바로 나온다"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "2. 함께 만들기",
+      "slides": [
+        {
+          "time": "50:00~65:00",
+          "title": "정리하고, 맡기고, 다듬으면 비서가 됩니다",
+          "lead": "도구를 새로 배우지 않습니다. 지금 쓰는 메모와 채팅창이 그대로 재료가 됩니다.",
+          "points": [
+            "1 정리 · 반복하는 일을 한 줄로",
+            "2 맡기기 · 조건을 붙여 지시",
+            "3 다듬기 · 틀린 부분만 고쳐 저장",
+            "도구는 ChatGPT 하나로 시작"
+          ],
+          "images": [
+            {
+              "src": "assets/fig-assistant-flow.svg",
+              "alt": "내 반복 업무를 정리하고, 조건을 붙여 맡기고, 다듬어 저장하는 세 단계 도해",
+              "caption": "내 업무 → 지시문 → 매일 자동. 세 칸이면 충분합니다."
+            }
+          ]
+        },
+        {
+          "time": "65:00~75:00",
+          "title": "프롬프트는 역할·상황·형식·금지, 네 칸이면 됩니다",
+          "lead": "잘 쓴 프롬프트는 문장이 길지 않습니다. 네 칸이 다 들어 있으면 짧아도 정확합니다.",
+          "points": [
+            "역할 · 너는 누구인가",
+            "상황 · 누가 무엇을 왜 하는가",
+            "형식 · 목록·글자 수·말투",
+            "금지 · 하지 말아야 할 것"
+          ]
+        },
+        {
+          "time": "75:00~95:00",
+          "title": "첫 실습 · 매일 아침 5분 브리핑",
+          "lead": "오늘 일정과 할 일을 붙여 넣으면, 우선순위가 정리된 아침 브리핑이 나옵니다.",
+          "prompt": "너는 60대 직장인의 일정 비서야.\n아래 일정과 할 일로 오늘 아침 브리핑을 만들어 줘.\n\n[일정] 10:00 주간보고 / 14:00 특강 준비 / 19:00 저녁 약속\n[할 일] 강의 자료 수정 / 병원 예약 확인\n\n조건\n1) 꼭 할 일 3개만, 시간 순서로\n2) 30분 안에 끝낼 일은 ‘지금’ 표시\n3) 8줄 이내, 존댓말로",
+          "activity": "내일 일정으로 바꿔 실행하고, 마음에 안 드는 한 줄을 조건으로 다시 시켜 봅니다."
+        },
+        {
+          "time": "95:00~105:00",
+          "title": "자동화는 ‘매일 같은 지시’에서 시작됩니다",
+          "lead": "한 번 잘 된 지시는 저장해 두고, 아침마다 같은 시간에 돌립니다.",
+          "points": [
+            "잘 된 지시는 문서 한 곳에 모으기",
+            "매일 아침 같은 시간에 실행",
+            "결과는 메일·메모로 남기기",
+            "한 달에 한 번만 점검"
+          ],
+          "images": [
+            {
+              "src": "assets/fig-before-after.svg",
+              "alt": "손으로 정리하던 아침 30분과 AI 비서와 함께하는 아침 3분을 비교한 도해",
+              "caption": "손으로 하던 30분이, 복사 한 번 3분으로."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. 마무리",
+      "slides": [
+        {
+          "time": "105:00~112:00",
+          "title": "주의할 것 다섯 가지",
+          "lead": "AI는 확인하지 않습니다. 확인은 사람이 하는 일로 남겨 두세요.",
+          "points": [
+            "개인정보·주민번호는 넣지 않기",
+            "숫자·날짜·이름은 원본과 대조",
+            "법률·의료·세무 답은 그대로 쓰지 않기",
+            "회사 문서는 공개 범위 확인",
+            "틀린 답을 알아채는 연습이 절반"
+          ]
+        },
+        {
+          "layout": "checklist",
+          "time": "112:00~116:00",
+          "title": "오늘 가져갈 것",
+          "lead": "집에 가기 전 3분, 다섯 줄만 확인하세요.",
+          "points": [
+            "내 반복 업무 3개 적기",
+            "프롬프트 하나 저장하기",
+            "내일 아침 브리핑 예약하기",
+            "틀린 답 하나 찾아 고치기",
+            "궁금한 점 질문 하나 남기기"
+          ]
+        },
+        {
+          "time": "116:00~118:00",
+          "title": "자주 묻는 질문 세 가지",
+          "lead": "수강생이 가장 많이 묻는 것부터 답합니다.",
+          "points": [
+            "“나이가 많아도 되나요?” — 말로 설명하듯 쓰면 됩니다",
+            "“무료로 되나요?” — 무료 버전으로 충분합니다",
+            "“틀린 답이 나오면요?” — 조건을 하나 더 붙입니다",
+            "“회사에서 써도 되나요?” — 사내 규정을 먼저 확인하세요"
+          ]
+        },
+        {
+          "time": "118:00~120:00",
+          "title": "다음 시간까지, 하나만 해 오세요",
+          "lead": "4주 과정의 목표는 도구를 아는 것이 아니라, 내 일이 줄어드는 것입니다.",
+          "points": [
+            "이번 주 · 아침 브리핑 3일 실행",
+            "다음 회차 · 내 업무 자동화 3개",
+            "가져올 것 · 잘 된 지시문과 실패한 지시문",
+            "질문은 강의실 게시판에 한 줄로"
+          ],
+          "activity": "오늘 만든 프롬프트를 저장하고, 내일 아침 7시에 한 번 실행해 봅니다."
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="slides.js"></script>
+</body>
+</html>
